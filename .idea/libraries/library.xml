@@ -1,0 +1,21 @@
+<component name="libraryTable">
+  <library name="library">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/core.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/gluegen-rt.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/jogl-all.jar!/" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library" />
+    </CLASSES>
+    <JAVADOC />
+    <NATIVE>
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/linux-aarch64" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/linux-amd64" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/linux-arm" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/macos-aarch64" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/macos-x86_64" />
+      <root url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library/windows-amd64" />
+    </NATIVE>
+    <SOURCES />
+    <jarDirectory url="file://$USER_HOME$/Downloads/processing-4.3.2-windows-x64/processing-4.3.2/core/library" recursive="false" />
+  </library>
+</component>
